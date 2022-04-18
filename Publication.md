@@ -22,9 +22,9 @@
 
 Feature Graphic (1024x500 RGB JPEG/PNG):
 
-![Feature Graphic](banner.png)
+![Feature Graphic](banner.jpg)
 
-[Feature Graphic](banner.png)
+[Feature Graphic](banner.jpg)
 
 Скриншоты:
 
